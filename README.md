@@ -1,1 +1,1 @@
-learn hwo to document and responsible reporting 
+learn how to document and responsible reporting 
